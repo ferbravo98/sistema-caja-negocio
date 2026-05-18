@@ -1,0 +1,4 @@
+# Requisitos mínimos
+# Ninguna dependencia externa necesaria; Tkinter forma parte de la distribución estándar de Python.
+# Si usa un virtualenv: python>=3.11
+
